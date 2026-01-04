@@ -1,12 +1,8 @@
-# Take inputs values from user
-x = input("Enter Value of x:")
-y = input("Enter Value of y:")
+# Program to check exam eligibility
 
-# Swapping
-temp = x
-x = y
-y = temp
+attendance = float(input("Enter your attendance percentage: "))
 
-# Displaying results after swapping
-print("value of x after swapping", x)
-print("value of y after swapping", y)
+if attendance >= 75:
+    print("You are eligible to appear for the exam.")
+else:
+    print("You are NOT eligible to appear for the exam.")
